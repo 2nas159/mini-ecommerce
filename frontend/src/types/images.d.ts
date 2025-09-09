@@ -1,0 +1,14 @@
+declare module '*.jpg';
+declare module '*.jpeg';
+declare module '*.png';
+declare module '*.gif';
+declare module '*.svg';
+declare module '*.webp';
+declare module '*.ico';
+declare module '*.bmp';
+declare module '*.tiff';
+declare module '*.mp4';
+declare module '*.webm';
+declare module '*.ogg';
+declare module '*.avi';
+declare module '*.mov';
